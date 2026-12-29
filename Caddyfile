@@ -1,9 +1,0 @@
-# HTTPS перед приложением. MAX принимает вебхук только на порту 443 с доверенным сертификатом.
-bot.example-clinic.ru {
-    @panel {
-        not path /webhook
-        not remote_ip 203.0.113.10   # заменить на внешний IP клиники
-    }
-    respond @panel 403
-    reverse_proxy 127.0.0.1:8000
-}
